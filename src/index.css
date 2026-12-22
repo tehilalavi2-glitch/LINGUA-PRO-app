@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #101820;
+  --color-surface: #17242D;
+  --color-surface-raised: #1D2C37;
+  --color-turquoise: #20D6C2;
+  --color-turquoise-dim: #17A898;
+  --color-silver: #C4CDD3;
+  --color-ink: #F5F8FA;
+  --color-muted: #87949C;
+  --color-danger: #E86A6A;
+  --color-warning: #E5B45C;
+  --color-success: #45C996;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --app-font-scale: 1;
+    --reading-line-height: 1.75;
+  }
+
+  html {
+    background-color: #101820;
+    color: #F5F8FA;
+    font-family: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: calc(15px * var(--app-font-scale));
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: 0.008em;
+  }
+
+  body {
+    margin: 0;
+    background-color: #101820;
+    color: #F5F8FA;
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid #20D6C2;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars for dark surfaces */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #101820;
+}
+::-webkit-scrollbar-thumb {
+  background: #283A47;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #364D5E;
+}
+
+.text-balance {
+  text-wrap: balance;
+}

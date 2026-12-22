@@ -1,0 +1,6 @@
+{
+  "name": "LINGUA PRO",
+  "description": "Personal offline English-learning laboratory with vocabulary, grammar, listening, speaking, reading, writing, exams, and Smart Memory progress tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
